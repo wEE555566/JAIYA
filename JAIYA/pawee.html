@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>รับข้อความและแสดงผล</title>
+</head>
+<body>
+  <h1>กรุณากรอกข้อความ</h1>
+  <input type="text" id="userInput" placeholder="พิมพ์ข้อความที่นี่">
+  <button onclick="showMessage()">แสดงข้อความ</button>
+  <div id="output" style="margin-top:20px; font-weight:bold;"></div>
+
+  <script>
+    function showMessage() {
+      const input = document.getElementById('userInput').value;
+      document.getElementById('output').textContent = input;
+    }
+  </script>
+</body>
+</html>
